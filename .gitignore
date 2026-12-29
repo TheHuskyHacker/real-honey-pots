@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs (honey spills)
+logs/*.log
+
+# Honey-specific ignores
+*.honey          # Actual honey files (too sticky for git)
+*.jar            # Jar files (the honey kind, not Java)
+bears/           # Bear den (do not version control bears)
+hive/            # Active bee hive (dangerous to commit)
+.bee_union_docs/ # Confidential labor negotiations
+ant_trails/      # We don't talk about the ants
+sticky_keyboards/ # Casualties of development
+
+# Secrets
+.secret_honey_recipe
+honey_supplier_contacts.txt
+bear_bribery_records.csv
+
+# OS files
+.DS_Store        # Even macOS can't resist honey
+Thumbs.db        # Windows honey thumbnails

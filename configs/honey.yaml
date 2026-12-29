@@ -1,0 +1,126 @@
+# ============================================
+# Real Honey Pots - Configuration
+# All values are measured in honey units (hu)
+# ============================================
+
+honeypot:
+  # Primary honey configuration
+  type: manuka               # manuka, clover, wildflower, buckwheat, acacia
+  origin: "New Zealand"
+  organic: true
+  fair_trade: true
+  viscosity: thick            # runny, medium, thick, thicc, solid_chunk
+  temperature: room           # chilled, room, warm, hot, lava, surface_of_sun
+
+  # Jar configuration
+  jar:
+    material: glass           # glass, ceramic, mason, skull_of_enemies, tupperware
+    capacity: 32oz
+    lid: twist                # twist, cork, wax_seal, honor_system, bear_proof
+    label: "Definitely Not a Honeypot"
+    color: amber
+    shape: classic            # classic, bear_shaped, hexagonal, tactical
+
+  # Network deployment
+  network:
+    ssh_port: 22
+    http_port: 80
+    https_port: 443
+    ftp_port: 21
+    telnet_port: 23
+    honey_overflow_port: 8080  # for when there's too much honey
+
+  # Honey drizzle settings (HTTP only)
+  drizzle:
+    rate: "5ml/s"
+    pattern: circular         # circular, zigzag, freestyle, jackson_pollock
+    consistency: smooth
+
+# Bear detection & response
+bears:
+  detection:
+    enabled: true
+    sensitivity: high         # low, medium, high, paranoid
+    species_tracking: true
+    alert_on_cubs: true       # cubs are cute but still bears
+
+  response:
+    action: observe           # observe, distract, offer_more_honey, panic, befriend
+    deploy_bees: false        # WARNING: cannot be undone
+    notify_park_ranger: true
+    sacrifice_intern: false   # HR said no
+
+  known_bears:
+    - name: "Gerald"
+      species: "Grizzly"
+      visits: 47
+      favorite_honey: manuka
+      status: "regular customer"
+
+    - name: "Susan"
+      species: "Black Bear"
+      visits: 12
+      favorite_honey: clover
+      status: "currently in server room"
+
+    - name: "Mr. Fluffington"
+      species: "Unknown (wears a hat)"
+      visits: 3
+      favorite_honey: "all of them"
+      status: "suspicious but polite"
+
+# Bee-as-a-Service (BaaS) Module
+baas:
+  enabled: false              # Set to true at your own risk
+  bee_count: 10000
+  queen_redundancy: 1         # Always have a backup queen
+  hive_location: "/var/hive"
+  sting_policy: "defensive"   # defensive, aggressive, philosophical
+  union_status: "negotiating" # content, negotiating, striking, revolution
+
+  shifts:
+    morning:
+      workers: 5000
+      guards: 200
+      tasks: ["pollination", "honey_production", "perimeter_defense"]
+    afternoon:
+      workers: 4000
+      guards: 300
+      tasks: ["honey_production", "bear_surveillance", "union_meeting"]
+    night:
+      workers: 1000
+      guards: 500
+      tasks: ["guard_duty", "existential_contemplation"]
+
+# Alerting
+alerts:
+  bear_detected: true
+  honey_low: true             # Alert when jar < 20%
+  honey_crystallized: true    # Needs reheating
+  bees_unionizing: true       # They want dental
+  pooh_sighting: true         # Copyright concerns
+  ant_invasion: true          # OH NO THE ANTS
+  coworker_eating_honey: true # This is a production honeypot, Karen
+
+  thresholds:
+    honey_critical: "10%"     # Emergency resupply
+    honey_warning: "25%"      # Order more
+    honey_optimal: "80%"      # Sweet spot (literally)
+    bear_proximity: "50ft"    # Start worrying
+    bee_morale: "low"         # They're thinking about it
+
+# Logging
+logging:
+  level: DEBUG                # DEBUG, INFO, WARNING, BEAR, CRITICAL, BEES
+  file: "logs/honey.log"
+  format: "[{timestamp}] [{level}] [{honey_type}] {message}"
+  rotate: "when_jar_is_full"
+  retain: "forever"           # Honey never expires, neither do our logs
+
+# Compliance
+compliance:
+  gdpr: true                  # General Data Protection for Real-honey
+  hipaa: false                # Honey Is Perfectly Acceptable Always Act
+  soc2: "pending"             # Security Of Clover 2
+  pci: "not_applicable"       # Payment Card Industry doesn't accept honey (yet)
+  iso_27001: "honey_certified"

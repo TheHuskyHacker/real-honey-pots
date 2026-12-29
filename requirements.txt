@@ -1,0 +1,26 @@
+# Real Honey Pots - Requirements
+# No external dependencies needed.
+# The only dependency is honey.
+# And bees.
+# And a willingness to accept bears into your life.
+
+# Core (built-in, like honey is built into nature)
+# socket - for networking (included with Python, like bees are included with flowers)
+# http.server - for serving honey over HTTP
+# threading - for multi-threaded honey deployment
+# json - for honey data serialization
+# random - for unpredictable honey behavior
+# time - because honey takes time, and so does patience
+# argparse - for parsing honey arguments
+
+# Optional: If you want to get fancy
+# pyyaml>=6.0        # For reading honey.yaml config
+# colorama>=0.4.6    # For colorful honey output
+# rich>=13.0         # For rich honey terminal displays
+
+# NOT required:
+# bears              # They show up on their own
+# bees               # They're already here
+# actual-honey       # You need to source this yourself (we recommend manuka)
+# fear               # Comes free with --bear-mode
+# regret             # Comes free with --deploy-bees --panic
